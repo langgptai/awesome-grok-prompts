@@ -5,6 +5,7 @@ A comprehensive collection of advanced prompts engineered for Grok AI. Features 
 
 ## 2026 note
 
+- **2026-11**: the xAI API lists **Grok 4.7** (`grok-4.7`, May 2026 knowledge cut-off) as its flagship, alongside `grok-4.6`, `grok-4.5`, the `grok-4.20-0309` reasoning / non-reasoning / multi-agent models and `grok-build-0.1`; media models are `grok-imagine-image-2.0`, `grok-imagine-video-1.5` and `grok-voice-3.0` ([xAI models](https://docs.x.ai/docs/models)). Grok 5 had not been released as of mid-November 2026. xAI also publishes the system prompts used by Grok on grok.com and X in [xai-org/grok-prompts](https://github.com/xai-org/grok-prompts).
 - Grok 4 (July 2025) and later Grok 4.x models are reasoning models with native tool use (code execution, web and X search) and a 256K context window; the jailbreak prompts below were collected for Grok 3 and are kept for research / archival purposes only — most no longer work on current models.
 - Official docs: [xAI API docs](https://docs.x.ai/)
 - General prompting advice for reasoning models (also applies to Grok): [DeepSeek V4 思考模式提示技巧](https://github.com/EmbraceAGI/awesome-chatgpt-zh/blob/main/docs/ChatGPT_prompts.md#deepseek-v4-思考模式提示技巧) · [LangGPT](https://github.com/langgptai/LangGPT)
